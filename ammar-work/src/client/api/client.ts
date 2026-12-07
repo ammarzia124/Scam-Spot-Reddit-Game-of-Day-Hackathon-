@@ -11,7 +11,7 @@ import type {
 } from '../../shared/types.js';
 import { MOCK_MESSAGES } from './mock.js';
 
-const IS_MOCK = import.meta.env.VITE_MOCK === '1';
+const IS_MOCK = import.meta.env.DEV && import.meta.env.VITE_MOCK === '1';
 
 // RISK-02: If the webview runs on a different origin than the HTTP handlers,
 // set this via postMessage from main.tsx before the first fetch call.

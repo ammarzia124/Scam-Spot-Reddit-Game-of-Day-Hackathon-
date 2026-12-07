@@ -6,7 +6,7 @@
 
 | Folder | Owner | Description |
 |--------|-------|-------------|
-| `ammar-work/` | Ammar Zia | Full Devvit app — server, client, game logic, content |
+| `fizza-work/` | Fizza | React frontend — client UI, components, game hooks |
 
 ## About the Game
 

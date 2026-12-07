@@ -18,6 +18,6 @@
     },
     "types": ["vite/client"]
   },
-  "include": ["src/client/**/*", "src/shared/**/*"],
+  "include": ["src/client/**/*", "src/shared/**/*", "tests/gameplay.test.tsx"],
   "exclude": ["node_modules", "dist"]
 }
