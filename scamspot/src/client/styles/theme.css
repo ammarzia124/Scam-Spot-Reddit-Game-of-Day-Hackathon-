@@ -1,0 +1,21 @@
+/* src/client/styles/theme.css */
+/* OWNER: Amna. Design tokens for ScamSpot — import this in index.html or main.tsx. */
+:root {
+  --color-scam:        #FF4500;
+  --color-safe:        #46D160;
+  --color-warning:     #FFB000;
+  --color-bg:          #1A1A1B;
+  --color-surface:     #272729;
+  --color-surface-alt: #343536;
+  --color-text:        #D7DADC;
+  --color-text-muted:  #818384;
+  --color-accent:      #FF4500;
+  --color-correct:     #46D160;
+  --color-incorrect:   #EA0027;
+  --color-flag:        #FF4500;
+  --radius-sm:         6px;
+  --radius-md:         12px;
+  --radius-lg:         20px;
+  --font-body:         'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono:         'IBM Plex Mono', monospace;
+}
