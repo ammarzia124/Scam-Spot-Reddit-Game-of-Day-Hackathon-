@@ -1,0 +1,161 @@
+/* src/client/styles/animations.css
+ * Lightweight CSS animations for ScamSpot gameplay.
+ * Uses only transform and opacity for mobile performance.
+ * Honors prefers-reduced-motion accessibility settings.
+ */
+
+@keyframes ss-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ss-sheet-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ss-flag-pop {
+  0% {
+    transform: scale(0.98);
+  }
+  55% {
+    transform: scale(1.015);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes ss-reward-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.82) translateY(4px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.06) translateY(-1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes ss-sparkle-float {
+  0% {
+    opacity: 0;
+    transform: translateY(4px) scale(0.5);
+  }
+  45% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.8);
+  }
+}
+
+@keyframes ss-celebrate-pulse {
+  0% {
+    opacity: 0;
+    transform: scale(0.93);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.025);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ss-orb-drift {
+  0% {
+    transform: translate3d(0, -8px, 0) scale(0.92);
+  }
+  100% {
+    transform: translate3d(12px, 14px, 0) scale(1.08);
+  }
+}
+
+.ss-anim-card-enter {
+  animation: ss-card-enter 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ss-anim-sheet-enter {
+  animation: ss-sheet-enter 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ss-anim-flag-pop {
+  animation: ss-flag-pop 220ms ease-out both;
+}
+
+.ss-anim-reward-pop {
+  animation: ss-reward-pop 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ss-anim-sparkle {
+  animation: ss-sparkle-float 850ms ease-out both;
+}
+
+.ss-anim-celebrate {
+  animation: ss-celebrate-pulse 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ss-progress-fill {
+  transition: width 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ss-btn-interactive {
+  transition: transform 110ms ease, opacity 150ms ease, background-color 160ms ease, border-color 160ms ease, box-shadow 110ms ease;
+}
+
+.ss-btn-interactive:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+@media (hover: hover) {
+  .ss-btn-interactive:hover:not(:disabled) {
+    transform: translateY(-1px);
+  }
+  .ss-btn-interactive:active:not(:disabled) {
+    transform: translateY(2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ss-game-shell::before,
+  .ss-game-shell::after,
+  .ss-anim-card-enter,
+  .ss-anim-sheet-enter,
+  .ss-anim-flag-pop,
+  .ss-anim-reward-pop,
+  .ss-anim-sparkle,
+  .ss-anim-celebrate {
+    animation: none !important;
+  }
+
+  .ss-progress-fill,
+  .ss-btn-interactive {
+    transition: none !important;
+  }
+
+  .ss-btn-interactive:active:not(:disabled),
+  .ss-btn-interactive:hover:not(:disabled) {
+    transform: none !important;
+  }
+}
