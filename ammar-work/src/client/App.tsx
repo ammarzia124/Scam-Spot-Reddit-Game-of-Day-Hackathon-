@@ -2,7 +2,7 @@
 // ScamSpot gameplay frontend root shell with unified responsive stage and persistent theme.
 import { useEffect, useState, type ReactNode } from 'react';
 import { api, setApiBase } from './api/client.js';
-import type { Channel, InitResponse, Result } from '@shared/types.js';
+import type { Channel, InitResponse, Result } from '../shared/types.js';
 import {
   GameScreen,
   getPerformanceMessage,
@@ -90,6 +90,8 @@ export default function App() {
   }
 
   useEffect(() => {
+    // Load today's puzzle once when the post opens.
+    // eslint-disable-next-line react-hooks/set-state-in-effect, react-hooks/exhaustive-deps
     loadPuzzle();
   }, []);
 

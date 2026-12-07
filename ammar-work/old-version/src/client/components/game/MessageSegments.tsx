@@ -2,7 +2,7 @@
 // Shared segment renderer for all 4 message channels.
 // Handles inline URL highlighting, red-flag selection taps, and post-answer highlights.
 import type { ReactNode } from 'react';
-import type { MessageSegment } from '../../../shared/types.js';
+import type { MessageSegment } from '@shared/types.js';
 import { LinkIcon } from './Icons.js';
 
 export interface MessageSegmentsProps {

@@ -113,7 +113,7 @@ function mockFetch<T>(path: string, init?: RequestInit): Promise<T> {
       lesson: 'Mock lesson: Legitimate organizations never ask for your credentials via unsolicited messages.',
       communityPctCorrect: 72,
       done: isLast,
-      ...(result ? { result } : {}),
+      result,
     } satisfies AnswerResult);
   }
 
@@ -133,9 +133,9 @@ function mockFetch<T>(path: string, init?: RequestInit): Promise<T> {
   if (route === '/api/leaderboard') {
     return ok<T>({
       entries: [
-        { rank: 1, userId: 'mock_user_1', username: 'mock_user_1', score: 5 },
-        { rank: 2, userId: 'dev_user', username: 'dev_user', score: 4 },
-        { rank: 3, userId: 'mock_user_3', username: 'mock_user_3', score: 3 },
+        { rank: 1, userId: 'mock_user_1', score: 5 },
+        { rank: 2, userId: 'dev_user',    score: 4 },
+        { rank: 3, userId: 'mock_user_3', score: 3 },
       ],
       totalPlayers: 128,
       myRank: 2,

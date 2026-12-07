@@ -2,7 +2,7 @@
 // Reusable message card shell supporting all 4 channels,
 // red-flag highlighting, and non-intrusive horizontal swipe gestures.
 import { useRef, type ReactNode, type TouchEvent } from 'react';
-import type { Channel, PublicMessage } from '../../../shared/types.js';
+import type { Channel, PublicMessage } from '@shared/types.js';
 import { ChatIcon, FlagIcon, MailIcon, PopupIcon, SmsIcon } from './Icons.js';
 import { SMSMessage } from './SMSMessage.js';
 import { EmailMessage } from './EmailMessage.js';

@@ -8,7 +8,7 @@ import type {
   GameStatus,
   PublicMessage,
   Result,
-} from '@shared/types.js';
+} from '../../shared/types.js';
 
 export type GamePhase =
   | 'reading'

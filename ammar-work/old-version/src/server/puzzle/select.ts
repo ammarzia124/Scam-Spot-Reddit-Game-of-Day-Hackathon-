@@ -1,6 +1,6 @@
 import type { MessageRecord, PublicMessage } from '../../shared/types.js';
 import { mulberry32, strToSeed, shuffle } from './seed.js';
-import messagesData from '../content/messages.json';
+import messagesData from '../../../content/messages.json' with { type: 'json' };
 
 const all = messagesData as MessageRecord[];
 

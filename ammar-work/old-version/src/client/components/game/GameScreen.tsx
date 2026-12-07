@@ -2,7 +2,7 @@
 // Main gameplay screen coordinating progress, 4 channel cards,
 // Scam/Safe controls, red-flag selection, persistent light/dark theme, and feedback.
 import { useEffect, useState, type ReactNode } from 'react';
-import type { AnswerResult, GameStatus, PublicMessage, Result } from '../../../shared/types.js';
+import type { AnswerResult, GameStatus, PublicMessage, Result } from '@shared/types.js';
 import { useGame } from '../../hooks/useGame.js';
 import { MoonIcon, ShieldIcon, SunIcon } from './Icons.js';
 import { GameProgress } from './GameProgress.js';

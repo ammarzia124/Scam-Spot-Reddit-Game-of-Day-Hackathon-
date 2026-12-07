@@ -1,6 +1,6 @@
 // src/client/components/game/SMSMessage.tsx
 // SMS-style message card content.
-import type { PublicMessage } from '@shared/types.js';
+import type { PublicMessage } from '../../../shared/types.js';
 import { getSenderInitials, MessageSegments } from './MessageSegments.js';
 
 export interface ChannelMessageProps {

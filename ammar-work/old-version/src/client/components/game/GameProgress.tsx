@@ -1,6 +1,6 @@
 // src/client/components/game/GameProgress.tsx
 // Segmented story-style progress HUD for the 5-message daily challenge.
-import type { AnswerResult } from '../../../shared/types.js';
+import type { AnswerResult } from '@shared/types.js';
 
 export interface GameProgressProps {
   currentIndex: number;

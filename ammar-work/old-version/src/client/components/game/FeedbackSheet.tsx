@@ -1,7 +1,7 @@
 // src/client/components/game/FeedbackSheet.tsx
 // Post-answer feedback sheet.
 // Displays post-answer verdict feedback, score reward, red-flag status, lesson, and Next CTA.
-import type { AnswerResult } from '../../../shared/types.js';
+import type { AnswerResult } from '@shared/types.js';
 import { AlertTriangleIcon, CheckCircleIcon, FlagIcon, LightbulbIcon } from './Icons.js';
 
 export interface FeedbackSheetProps {

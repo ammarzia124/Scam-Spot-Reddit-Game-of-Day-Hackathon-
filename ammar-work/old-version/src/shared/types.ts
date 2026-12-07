@@ -82,13 +82,12 @@ export interface Result {
 export interface ShareResponse {
   ok: boolean;
   shareText?: string;
-  commentUrl?: string | null;
+  commentUrl?: string;
 }
 
 export interface LeaderboardEntry {
   rank: number;
   userId: string;
-  username: string;
   score: number;
 }
 

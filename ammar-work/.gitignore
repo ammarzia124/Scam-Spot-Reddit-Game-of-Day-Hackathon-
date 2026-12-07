@@ -1,6 +1,4 @@
-node_modules/
-dist/
-webroot/
+node_modules
+dist
 .env*
 *.log
-coverage/
