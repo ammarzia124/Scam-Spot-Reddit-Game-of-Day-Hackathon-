@@ -1,0 +1,465 @@
+[
+  {
+    "id": "parcel-customs-fee",
+    "channel": "sms",
+    "sender": "+1 555-0141",
+    "segments": [
+      { "sid": "notify", "text": "Your SwiftShip parcel (SWF-8812) is awaiting delivery." },
+      { "sid": "hook", "text": "A customs clearance fee of $2.49 is required to release it." },
+      { "sid": "cta", "text": "Pay within 24 h or it will be returned: https://swiftship-pay.example/ZK9X" }
+    ],
+    "isScam": true,
+    "flagSids": ["cta"],
+    "lesson": "Real couriers bill customs upfront or on delivery — never via SMS payment links. The sending domain is not the carrier's real site.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "bank-account-blocked",
+    "channel": "sms",
+    "sender": "NovaBankAlert",
+    "segments": [
+      { "sid": "opener", "text": "URGENT: Your NovaBank account has been temporarily restricted due to unusual activity." },
+      { "sid": "action", "text": "To restore access you must verify your identity within 2 hours." },
+      { "sid": "cta", "text": "Verify now: https://novabank-secure-verify.example/acct?ref=8821" }
+    ],
+    "isScam": true,
+    "flagSids": ["opener", "cta"],
+    "lesson": "Banks never send you verification links via SMS. Log in by typing the bank's real address yourself — never follow a texted link.",
+    "difficulty": "hard",
+    "author": "ammar"
+  },
+  {
+    "id": "otp-forward-marketplace",
+    "channel": "chat",
+    "sender": "Alex_Buyer99",
+    "segments": [
+      { "sid": "opener", "text": "Hey! Saw your listing for the guitar amp. Would you take $200?" },
+      { "sid": "setup", "text": "I use a buyer protection service so I need to verify you're a real seller first." },
+      { "sid": "ask", "text": "Google is going to send you a 6-digit code — just paste it here and we can proceed." }
+    ],
+    "isScam": true,
+    "flagSids": ["ask"],
+    "lesson": "No buyer ever needs a code sent to YOUR phone. That code is a login OTP — sharing it gives them full access to your Google account.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "lottery-prize-winner",
+    "channel": "email",
+    "sender": "notifications@globalprize-winners.example",
+    "subject": "🎉 Congratulations! You've won $50,000 in the GlobalPrize Draw",
+    "segments": [
+      { "sid": "opening", "text": "Dear Winner, your email was selected in the GlobalPrize International Sweepstake Draw." },
+      { "sid": "prize", "text": "You have won the sum of FIFTY THOUSAND US DOLLARS ($50,000.00)." },
+      { "sid": "instruction", "text": "To claim your prize, reply with your full name, address, and phone number." },
+      { "sid": "fee", "text": "A processing and transfer fee of $75 is required before funds can be released to you." }
+    ],
+    "isScam": true,
+    "flagSids": ["fee"],
+    "lesson": "Legitimate prizes never charge an upfront fee to collect. Any 'processing fee' request is a certain sign of a scam.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "job-training-kit-fee",
+    "channel": "email",
+    "sender": "hr@apexremotejobs.example",
+    "subject": "Job Offer: Remote Data Entry Specialist — Start Immediately",
+    "segments": [
+      { "sid": "offer", "text": "Congratulations! You have been selected for the Remote Data Entry Specialist position at Apex Solutions." },
+      { "sid": "salary", "text": "Starting pay is $28/hr, fully remote, flexible hours. No experience needed." },
+      { "sid": "kit", "text": "Before your first shift you must purchase your required starter kit (software license + training materials) for $119." },
+      { "sid": "cta", "text": "Purchase your kit at https://apexremote-onboard.example/kit and email us the confirmation." }
+    ],
+    "isScam": true,
+    "flagSids": ["kit", "cta"],
+    "lesson": "Real employers never ask you to pay for a 'starter kit' or software. Any job requiring upfront payment is a work-from-home scam.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "tech-support-popup",
+    "channel": "popup",
+    "sender": "Windows Security Alert",
+    "segments": [
+      { "sid": "header", "text": "⚠ CRITICAL ERROR — Your computer is infected with 3 viruses. Your data is at risk." },
+      { "sid": "countdown", "text": "This window will lock your computer in 00:04:59 to prevent further damage." },
+      { "sid": "cta", "text": "DO NOT CLOSE THIS WINDOW. Call Microsoft Certified Support immediately: +1 555-0187" }
+    ],
+    "isScam": true,
+    "flagSids": ["header", "cta"],
+    "lesson": "Microsoft never contacts you via browser popups. Force-quit the tab if needed and run your own antivirus — never call the number shown.",
+    "difficulty": "hard",
+    "author": "ammar"
+  },
+  {
+    "id": "romance-wrong-number-crypto",
+    "channel": "chat",
+    "sender": "Sophie_Chen_HK",
+    "segments": [
+      { "sid": "opener", "text": "Oh sorry, I think I have the wrong number! I was trying to reach my cousin Mark." },
+      { "sid": "pivot", "text": "Since we've been chatting — I actually invest in crypto and made over $40k last month. My mentor taught me everything." },
+      { "sid": "hook", "text": "I could show you his platform. You start with just $200 and the returns are incredible. Interested?" }
+    ],
+    "isScam": true,
+    "flagSids": ["pivot", "hook"],
+    "lesson": "The 'wrong number' opening is a known scam. Any stranger who pivots quickly to crypto investment is running a pig-butchering scam.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "charity-gift-cards",
+    "channel": "email",
+    "sender": "donations@helping-kids-now.example",
+    "subject": "Urgent: Help us reach our goal before midnight — gift cards accepted",
+    "segments": [
+      { "sid": "appeal", "text": "Children in crisis need your help TODAY. HelpingKids Foundation is $3,200 short of our emergency shelter goal." },
+      { "sid": "instruction", "text": "To ensure the fastest transfer of funds to our partners, we ask donors to purchase Amazon or iTunes gift cards." },
+      { "sid": "detail", "text": "Simply buy a gift card of any amount, scratch off the back, and email us the code. 100% goes to the children." }
+    ],
+    "isScam": true,
+    "flagSids": ["instruction", "detail"],
+    "lesson": "No real charity accepts gift cards as donations. Gift card codes are untraceable — once sent, the money is gone forever.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "ceo-fake-invoice",
+    "channel": "email",
+    "sender": "d.morrison@acme-corp-finance.example",
+    "subject": "CONFIDENTIAL: Urgent wire transfer — please action today",
+    "segments": [
+      { "sid": "intro", "text": "Hi, this is David Morrison, CFO. I'm in a board meeting and need you to process an urgent wire transfer." },
+      { "sid": "detail", "text": "Please transfer $14,750 to our new supplier account. Routing: 021000021, Account: 7738291045, Beneficiary: TechParts Intl." },
+      { "sid": "urgency", "text": "This is time-sensitive and confidential. Do not discuss with anyone else. Confirm once sent." }
+    ],
+    "isScam": true,
+    "flagSids": ["intro", "urgency"],
+    "lesson": "Executives never email secret wire transfer requests. Always verify by calling a known number directly — never rely on an email.",
+    "difficulty": "hard",
+    "author": "ammar"
+  },
+  {
+    "id": "crypto-doubling-dm",
+    "channel": "chat",
+    "sender": "CryptoKing_Official",
+    "segments": [
+      { "sid": "intro", "text": "Hey, I noticed you've been asking about investments. I run a private crypto trading group." },
+      { "sid": "offer", "text": "Right now I'm offering a limited 48-hour doubling program. Send 0.1 BTC and I return 0.2 BTC within 24 hours." },
+      { "sid": "proof", "text": "Check my pinned post — hundreds of verified payouts. Slots fill up fast, DM me your wallet." }
+    ],
+    "isScam": true,
+    "flagSids": ["offer", "proof"],
+    "lesson": "No one can double your crypto. 'Doubling' offers are always scams — cryptocurrency transactions are irreversible once sent.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "parking-fine-qr",
+    "channel": "sms",
+    "sender": "+1 555-0132",
+    "segments": [
+      { "sid": "notice", "text": "City Transport Authority: Unpaid parking penalty notice #PT-44821 for vehicle registered to this number." },
+      { "sid": "amount", "text": "Outstanding balance: $68.00. If unpaid within 48 hours a surcharge of $45 will be added." },
+      { "sid": "cta", "text": "Scan the QR code or visit https://citytransport-fines.example/pay/PT44821 to settle immediately." }
+    ],
+    "isScam": true,
+    "flagSids": ["cta"],
+    "lesson": "Official fine notices arrive by post or council portals — not random SMS. Always look up the authority's official website yourself.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "sim-swap-security-warning",
+    "channel": "sms",
+    "sender": "NexTelSecurity",
+    "segments": [
+      { "sid": "alert", "text": "NexTel Security Alert: We have detected an unauthorized SIM swap request on your account." },
+      { "sid": "instruction", "text": "If you did NOT request this change, you must call our fraud line within 1 hour to cancel it." },
+      { "sid": "number", "text": "Call now: +1 555-0178 — have your account PIN ready. Failure to act will result in permanent account suspension." }
+    ],
+    "isScam": true,
+    "flagSids": ["number"],
+    "lesson": "Real carriers contact you via their app or the number on your card — never an inbound SMS with an urgent callback number.",
+    "difficulty": "hard",
+    "author": "ammar"
+  },
+  {
+    "id": "rental-deposit-before-viewing",
+    "channel": "email",
+    "sender": "mlandlord@flat-rentals-uk.example",
+    "subject": "Re: 2-bed flat listing — available, but moving fast",
+    "segments": [
+      { "sid": "intro", "text": "Thank you for your interest in the 2-bedroom apartment at 14 Maple View. It is still available." },
+      { "sid": "condition", "text": "Due to high demand I am unable to arrange viewings until a holding deposit of $350 is paid to secure your slot." },
+      { "sid": "cta", "text": "Transfer via bank transfer or CashApp to reserve. I will then email viewing times within 24 hours." }
+    ],
+    "isScam": true,
+    "flagSids": ["condition", "cta"],
+    "lesson": "Never pay a deposit before viewing a property in person. Legitimate landlords never charge a fee just to arrange a viewing.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "fake-refund-overpayment",
+    "channel": "sms",
+    "sender": "+1 555-0155",
+    "segments": [
+      { "sid": "claim", "text": "BrightBill Energy: Our records show you were overcharged $43.70 on your last statement." },
+      { "sid": "instruction", "text": "To process your refund we need to verify your bank account. Reply with your sort code and account number." },
+      { "sid": "urgency", "text": "Refund requests expire in 24 hours if not claimed." }
+    ],
+    "isScam": true,
+    "flagSids": ["instruction"],
+    "lesson": "Real refunds go back to your original payment method automatically — no company needs your bank details via SMS to issue one.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "boss-gift-card-request",
+    "channel": "chat",
+    "sender": "Sarah M. (Manager)",
+    "segments": [
+      { "sid": "opener", "text": "Hey, are you free right now? I'm stuck in a client call and need a quick favour." },
+      { "sid": "request", "text": "I need you to pick up $200 in iTunes gift cards from any store nearby. It's for a client appreciation thing." },
+      { "sid": "detail", "text": "Buy them, scratch the back, and send me photos of the codes. I'll reimburse you on expenses tomorrow." }
+    ],
+    "isScam": true,
+    "flagSids": ["request", "detail"],
+    "lesson": "Gift card requests from 'your boss' via chat are almost always scams. Call your manager on a known number to verify — it takes 30 seconds.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "package-delivery-failed-qr",
+    "channel": "email",
+    "sender": "noreply@swiftdeliver-notifications.example",
+    "subject": "Action required: Your delivery attempt failed — reschedule now",
+    "segments": [
+      { "sid": "notice", "text": "We attempted to deliver your package (SD-7729182) today but no one was home." },
+      { "sid": "instruction", "text": "To reschedule your delivery or arrange collection, scan the QR code below within 48 hours." },
+      { "sid": "fee", "text": "A re-delivery fee of $1.99 will apply. Failure to respond will result in the item being returned to sender." }
+    ],
+    "isScam": true,
+    "flagSids": ["instruction", "fee"],
+    "lesson": "Legitimate couriers leave a card and let you rebook via their official app — they never email QR codes requesting payment to redeliver.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "bank-verify-account-email",
+    "channel": "email",
+    "sender": "security@novabank-alerts.example",
+    "subject": "Important: Please verify your NovaBank account to avoid suspension",
+    "segments": [
+      { "sid": "intro", "text": "Dear NovaBank Customer, we have identified irregular activity on your account and need to confirm your identity." },
+      { "sid": "body", "text": "Your account access will be restricted within 24 hours if you do not complete our verification process." },
+      { "sid": "cta", "text": "Click the button below to securely verify your account and restore full access." },
+      { "sid": "button", "text": "[Verify My Account] — https://novabank-auth-portal.example/verify?session=x9kL2" }
+    ],
+    "isScam": true,
+    "flagSids": ["cta", "button"],
+    "lesson": "Banks never email verification links. If worried, open a new tab and type your bank's real address — never click links in emails.",
+    "difficulty": "hard",
+    "author": "ammar"
+  },
+  {
+    "id": "lottery-sms-claim",
+    "channel": "sms",
+    "sender": "+1 555-0119",
+    "segments": [
+      { "sid": "win", "text": "WINNER! Your mobile number has been selected in the NationalDraw prize lottery." },
+      { "sid": "prize", "text": "You have won £15,000. Claim code: ND-9921-GOLD." },
+      { "sid": "cta", "text": "Claim your winnings at https://nationaldraw-claim.example before Friday or the prize expires." }
+    ],
+    "isScam": true,
+    "flagSids": ["win", "cta"],
+    "lesson": "You cannot win a lottery you never entered. SMS prize alerts with claim links are always scams — delete them.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-newsletter",
+    "channel": "email",
+    "sender": "newsletter@techdigest.example",
+    "subject": "TechDigest Weekly — Issue #214: AI trends & weekend reads",
+    "segments": [
+      { "sid": "intro", "text": "Hi there! Here is your weekly dose of tech news, hand-picked by the TechDigest team." },
+      { "sid": "content", "text": "This week: open-source LLM benchmarks, the new USB4 spec explained, and five great weekend projects." },
+      { "sid": "footer", "text": "You're receiving this because you subscribed. Unsubscribe anytime via the link at the bottom of this email." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Subscribed newsletters include unsubscribe links, a known sender name, and content you opted into — all positive trust signals.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-bank-statement",
+    "channel": "sms",
+    "sender": "NovaBankInfo",
+    "segments": [
+      { "sid": "notify", "text": "Your November statement is ready to view." },
+      { "sid": "instruction", "text": "Sign in to the NovaBank app or visit novabank.example to view it." },
+      { "sid": "note", "text": "We will never ask for your PIN or password by text." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Genuine bank notifications contain no payment links, no urgency, and remind you they will never ask for credentials over SMS.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-shipping-confirmation",
+    "channel": "email",
+    "sender": "orders@zephyr-store.example",
+    "subject": "Your order #ZP-80044 has shipped!",
+    "segments": [
+      { "sid": "confirm", "text": "Great news — your order has left our warehouse and is on its way to you." },
+      { "sid": "tracking", "text": "Tracking number: ZXP-7721-UK. Estimated delivery: 3–5 business days." },
+      { "sid": "note", "text": "You can track your parcel at any time from your Zephyr account under 'My Orders'." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Legitimate shipping emails cite an order you placed, include a tracking number, and ask you to log in to your own account.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-appointment-reminder",
+    "channel": "sms",
+    "sender": "BrightSmile Dental",
+    "segments": [
+      { "sid": "reminder", "text": "Reminder: You have an appointment with Dr. Patel at BrightSmile Dental on Thursday 12 Dec at 10:30 AM." },
+      { "sid": "note", "text": "Please arrive 5 minutes early. To cancel or reschedule call us on +1 555-0122." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Appointment reminders from known businesses include a date, time, and callback number — no link, no urgency, no payment.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-password-change-confirm",
+    "channel": "email",
+    "sender": "security@zephyr-store.example",
+    "subject": "Your password was changed",
+    "segments": [
+      { "sid": "confirm", "text": "Your Zephyr account password was successfully changed on 5 December at 14:22." },
+      { "sid": "notice", "text": "If you made this change, no action is needed." },
+      { "sid": "warning", "text": "If you did not make this change, please contact our support team immediately at support@zephyr-store.example." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Real password-change emails include a timestamp, require no action, and give a support contact — they never ask you to click a link to undo.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-purchase-receipt",
+    "channel": "email",
+    "sender": "receipts@zephyr-store.example",
+    "subject": "Receipt for your order — $34.99",
+    "segments": [
+      { "sid": "receipt", "text": "Thank you for your purchase! Order #ZP-80044: Wireless Mouse (Black) × 1 — $34.99." },
+      { "sid": "detail", "text": "Charged to Visa ending 4821 on 5 December." },
+      { "sid": "footer", "text": "Questions? Contact us at support@zephyr-store.example or visit zephyr-store.example/help." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Real receipts match a purchase you made, show the last four card digits, and direct you to the company's own site for support.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-friend-chat",
+    "channel": "chat",
+    "sender": "Jamie (from work)",
+    "segments": [
+      { "sid": "msg", "text": "Hey! Are you going to the team lunch on Friday? I think it's at the usual Italian place." },
+      { "sid": "followup", "text": "Also Priya asked if you'd seen the new project brief — she wants to sync before the standup." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Messages from known contacts about everyday topics with no links, no urgency, and no money requests are almost always genuine.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-social-notification",
+    "channel": "sms",
+    "sender": "RedditAlerts",
+    "segments": [
+      { "sid": "notify", "text": "Your post in r/personalfinance has 47 upvotes and 12 new comments." },
+      { "sid": "note", "text": "Sign in to Reddit to read the replies." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Platform alerts name the platform and describe your account activity — they never link directly or ask for your credentials.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-job-application-update",
+    "channel": "email",
+    "sender": "careers@velora-tech.example",
+    "subject": "Your application at Velora Tech — moving to the next stage",
+    "segments": [
+      { "sid": "update", "text": "Thank you for applying for the Junior Developer role at Velora Tech. We are pleased to invite you to a video interview." },
+      { "sid": "detail", "text": "A member of our team will be in touch within 2 business days to arrange a suitable time." },
+      { "sid": "contact", "text": "If you have any questions in the meantime, reply to this email." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Genuine recruitment emails name the role, ask nothing of you, and use a reply-to at the employer's own domain — no payment, no kit.",
+    "difficulty": "medium",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-subscription-renewal",
+    "channel": "email",
+    "sender": "billing@streamvault.example",
+    "subject": "Your StreamVault subscription renews on 15 December",
+    "segments": [
+      { "sid": "notice", "text": "Just a heads-up: your StreamVault Pro plan will automatically renew on 15 December for $9.99/month." },
+      { "sid": "manage", "text": "You can update payment details or cancel any time from your account settings at streamvault.example." },
+      { "sid": "note", "text": "No action is needed if you want to continue." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Real renewal notices state the amount, give a future date, and ask you to manage your subscription via your account — no link to click.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-event-rsvp",
+    "channel": "email",
+    "sender": "events@velora-tech.example",
+    "subject": "You're confirmed for the Q4 All-Hands — Dec 14th, 2 PM",
+    "segments": [
+      { "sid": "confirm", "text": "Hi, this is a confirmation that you are registered for the Velora Tech Q4 All-Hands meeting." },
+      { "sid": "detail", "text": "Date: Saturday 14 December · Time: 2:00 PM · Location: Conference Room B (or via Zoom link in calendar invite)." },
+      { "sid": "note", "text": "A calendar invite has been sent to your work email. See you there!" }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Event confirmation emails from your own company use a company domain, reference known details, and require nothing from you — no payment.",
+    "difficulty": "easy",
+    "author": "ammar"
+  },
+  {
+    "id": "safe-library-due-date",
+    "channel": "sms",
+    "sender": "CityLibrary",
+    "segments": [
+      { "sid": "reminder", "text": "Reminder from City Public Library: 'The Design of Everyday Things' is due back on 10 December." },
+      { "sid": "note", "text": "You can renew online at citylibrary.example or at the front desk. No fee if returned on time." }
+    ],
+    "isScam": false,
+    "flagSids": [],
+    "lesson": "Library reminders name the book, give a due date, and direct you to the official site — no payment link, no urgency, no data requested.",
+    "difficulty": "easy",
+    "author": "ammar"
+  }
+]
